@@ -1,0 +1,14 @@
+[   19136ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_compiled_2ce9398a._.js:16383
+[   21073ms] [LOG] [Fast Refresh] done in NaNms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   27811ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   27862ms] [LOG] [Fast Refresh] done in 152ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   32958ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   34517ms] [LOG] [Fast Refresh] done in 1662ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   37284ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   37315ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   41914ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   41922ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  154471ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  155513ms] [LOG] [Fast Refresh] done in 1144ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[  164081ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  164108ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847

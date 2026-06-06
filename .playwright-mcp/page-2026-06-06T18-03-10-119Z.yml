@@ -1,0 +1,110 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a beautiful cocktail card component with the name, ingredients list, instructions, and a vibrant gradient background
+            - img [ref=e58]
+          - generic [ref=e79]:
+            - img [ref=e82]
+            - generic [ref=e87]:
+              - generic [ref=e90]: str_replace_editor
+              - separator [ref=e91]
+              - generic [ref=e94]: str_replace_editor
+              - separator [ref=e95]
+              - generic [ref=e96]:
+                - paragraph [ref=e97]: "Done! I've created a beautiful cocktail card component with:"
+                - list [ref=e98]:
+                  - listitem [ref=e99]:
+                    - strong [ref=e100]: Vibrant gradient header
+                    - text: (emerald to cyan to blue)
+                  - listitem [ref=e101]:
+                    - strong [ref=e102]: Cocktail name
+                    - text: prominently displayed
+                  - listitem [ref=e103]:
+                    - strong [ref=e104]: Ingredients list
+                    - text: with bullet points
+                  - listitem [ref=e105]:
+                    - strong [ref=e106]: Instructions section
+                    - text: with numbered steps
+                  - listitem [ref=e107]:
+                    - strong [ref=e108]: Elegant styling
+                    - text: with rounded corners, shadows, and gradient accents
+                  - listitem [ref=e109]:
+                    - strong [ref=e110]: Responsive design
+                    - text: that works on different screen sizes
+                - paragraph [ref=e111]:
+                  - text: The component accepts a
+                  - code [ref=e112]: cocktail
+                  - text: object with
+                  - code [ref=e113]: name
+                  - text: ","
+                  - code [ref=e114]: ingredients
+                  - text: ", and"
+                  - code [ref=e115]: instructions
+                  - text: properties. The example shows a Mojito recipe.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [active] [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e78]:
+        - generic [ref=f4e5]:
+          - heading "Mojito" [level=1] [ref=f4e7]
+          - generic [ref=f4e9]:
+            - generic [ref=f4e10]:
+              - heading "Ingredients" [level=2] [ref=f4e11]: Ingredients
+              - list [ref=f4e13]:
+                - listitem [ref=f4e14]:
+                  - generic [ref=f4e15]: •
+                  - generic [ref=f4e16]: 2 oz white rum
+                - listitem [ref=f4e17]:
+                  - generic [ref=f4e18]: •
+                  - generic [ref=f4e19]: 1 oz fresh lime juice
+                - listitem [ref=f4e20]:
+                  - generic [ref=f4e21]: •
+                  - generic [ref=f4e22]: 0.5 oz simple syrup
+                - listitem [ref=f4e23]:
+                  - generic [ref=f4e24]: •
+                  - generic [ref=f4e25]: 6-8 fresh mint leaves
+                - listitem [ref=f4e26]:
+                  - generic [ref=f4e27]: •
+                  - generic [ref=f4e28]: 2 oz soda water
+                - listitem [ref=f4e29]:
+                  - generic [ref=f4e30]: •
+                  - generic [ref=f4e31]: Ice cubes
+                - listitem [ref=f4e32]:
+                  - generic [ref=f4e33]: •
+                  - generic [ref=f4e34]: Lime wheel for garnish
+            - generic [ref=f4e36]:
+              - heading "Instructions" [level=2] [ref=f4e37]: Instructions
+              - list [ref=f4e39]:
+                - listitem [ref=f4e40]:
+                  - generic [ref=f4e41]: "1"
+                  - generic [ref=f4e42]: Gently muddle mint leaves with simple syrup in a tall glass
+                - listitem [ref=f4e43]:
+                  - generic [ref=f4e44]: "2"
+                  - generic [ref=f4e45]: Fill the glass with ice cubes
+                - listitem [ref=f4e46]:
+                  - generic [ref=f4e47]: "3"
+                  - generic [ref=f4e48]: Add white rum and fresh lime juice
+                - listitem [ref=f4e49]:
+                  - generic [ref=f4e50]: "4"
+                  - generic [ref=f4e51]: Top with soda water and stir well
+                - listitem [ref=f4e52]:
+                  - generic [ref=f4e53]: "5"
+                  - generic [ref=f4e54]: Garnish with a lime wheel and mint sprig
+                - listitem [ref=f4e55]:
+                  - generic [ref=f4e56]: "6"
+                  - generic [ref=f4e57]: Serve immediately and enjoy!
+  - alert [ref=e51]
